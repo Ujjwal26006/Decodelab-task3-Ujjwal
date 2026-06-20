@@ -1,6 +1,6 @@
-# Decodelab-task2-Ujjwal
-SkillForge: Built the Backend
-# 💾 SkillForge Database Integration
+# Decodelab-task3-Ujjwal
+
+# 💾 SkillForge: Database Integration
 
 Built for the SkillForge Learning Management System.
 
